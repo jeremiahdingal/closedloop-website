@@ -1,0 +1,6 @@
+# Ignore parent directory files
+../*
+
+# OS files
+.DS_Store
+Thumbs.db
